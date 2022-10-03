@@ -5,9 +5,9 @@
 
 - [Overview](#overview)
 - [Projects](#projects)
-  - [`elm-land`](#elm-land)
-  - [`@elm-land/graphql`](#elm-landgraphql)
-  - [`@elm-land/ui`](#elm-landui)
+  - [`elm-land`](#-elm-land-1)
+  - [`@elm-land/graphql`](#-elm-landgraphql)
+  - [`@elm-land/ui`](#-elm-landui)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
 
@@ -31,7 +31,7 @@ As a beginner, how can you get those benefits? The web frameworks mentioned abov
 
 The Elm Land monorepo contains many projects that address different problems in the web development space. Here is a breakdown 
 
-### `elm-land`
+### 🌈 elm-land
 
 Building a wonderful web app in Elm is 100% possible– but there are a lot of choices you have to make along the way. The `elm-land` project provides tooling and an opinionated way to organize your application, and you'll get the benefits of building things in a standard way. Following Elm Land's conventions enables you to leverage years of combined experience. If you need help, the community can provide consistent answers– because we all run into similar challenges when building real things!
 
@@ -45,7 +45,7 @@ Here are just a few questions that the `elm-land` project is designed to help an
 
 [Learn more here](./projects/elm-land)
 
-### `@elm-land/graphql`
+### 🔄 @elm-land/graphql
 
 __Motivation__
 
@@ -57,7 +57,7 @@ When working with a GraphQL API, the backend _always_ provides a GraphQL schema 
 
 [Learn more here](./projects/elm-landgraphql)
 
-### `@elm-land/ui`
+### 🎨 @elm-land/ui
 
 [Elm UI](https://github.com/mdgriffith/elm-ui) completely changed the way that I build CSS layouts. [TailwindCSS](https://tailwindcss.com/) changed the way folks can scale their design systems. By combining these two projects into one package, we'll be able to leverage:
 
