@@ -43,8 +43,6 @@ Here are just a few questions that the `elm-land` project is designed to help an
 - "How do I add new pages and routes?"
 - "How do I share information from one page to another?"
 
-[Learn more here](./projects/elm-land)
-
 ### 🔄 @elm-land/graphql
 
 __Motivation__
@@ -55,8 +53,6 @@ If you are new to Elm (like I was) initially learning how to write your own JSON
 
 When working with a GraphQL API, the backend _always_ provides a GraphQL schema that perfectly describes what kind of JSON will be returned. Rather than writing those JSON decoders by hand, we can have a tool that reliably generates that JSON code for you from a standard `.graphql` file!
 
-[Learn more here](./projects/elm-landgraphql)
-
 ### 🎨 @elm-land/ui
 
 [Elm UI](https://github.com/mdgriffith/elm-ui) completely changed the way that I build CSS layouts. [TailwindCSS](https://tailwindcss.com/) changed the way folks can scale their design systems. By combining these two projects into one package, we'll be able to leverage:
@@ -64,8 +60,6 @@ When working with a GraphQL API, the backend _always_ provides a GraphQL schema 
 - Easy refactoring when adding/removing design system tokens
 - Clear, readable class names in the browser
 - One place to define your design system
-
-[Learn more here](./projects/elm-landui)
 
 ## Roadmap
 
