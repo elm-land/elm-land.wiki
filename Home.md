@@ -45,8 +45,6 @@ Here are just a few questions that the `elm-land` project is designed to help an
 
 ### 🔄 @elm-land/graphql
 
-__Motivation__
-
 Because Elm has an emphasis on building reliable web apps, it works with JSON in a unique way. If you've used an REST API, you know that the JSON you actually receive from an API might not match what your application expected! Elm uses something called "JSON decoders" to handle these kinds of problems right away, so they don't lead to unexpected bugs later on in your UI.
 
 If you are new to Elm (like I was) initially learning how to write your own JSON decoders can be intimatidating. Luckily, this common hurdle can be avoided entirely if your backend is using GraphQL!
