@@ -8,7 +8,6 @@
   - [`elm-land`](#-elm-land-1)
   - [`@elm-land/graphql`](#-elm-landgraphql)
   - [`@elm-land/ui`](#-elm-landui)
-- [Roadmap](#roadmap)
 - [Contributing](#contributing)
 
 ## Overview
