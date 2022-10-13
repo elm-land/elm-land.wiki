@@ -31,6 +31,7 @@ The core `elm-land` command-line tool (available on NPM) is designed to make cre
 - [x] Providing built-in helpers for authentication (`elm-land customize auth`) 
 - [ ] Allow folks to see all routes in their app (`elm-land routes`)
 - [ ] Add support for catch-all routes (`/blog/*`)
+- [ ] Elm-quality error messages for Elm Land errors (User should _never_ see an Elm error in a generated file)
 - [ ] Explore TypeScript interop as the default
 
 ### Sharing guides & resources
@@ -40,10 +41,10 @@ The official Elm Land website ([elm.land](https://elm.land)) is a resource to he
 - [x] Hello, world!
 - [x] Pages, layouts, and CSS
 - [x] User input
-- [x] Working with REST APIs
+- [x] JSON and REST APIs
 - [ ] User authentication
 - [ ] URLs and query parameters
-- [ ] Interop with JavaScript & HTML
+- [ ] Interop with JavaScript
 - [ ] Handling errors in production
 - [ ] Working with GraphQL APIs
 - [ ] Building a design system
