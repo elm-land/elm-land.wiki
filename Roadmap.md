@@ -48,6 +48,7 @@ The official Elm Land website ([elm.land](https://elm.land)) is a resource to he
 - [ ] Working with GraphQL APIs
 - [ ] Building a design system
 - [x] Deploying to production
+- [ ] Upgrading from [elm-spa](https://elm-spa.dev)
 
 ### Providing a plugin ecosystem
 
