@@ -59,28 +59,10 @@ When working with a GraphQL API, the backend _always_ provides a GraphQL schema 
 - Clear, readable class names in the browser
 - One place to define your design system
 
-## Roadmap
-
-Today, the Elm Land project is published on NPM under an early-access `v0.x` alpha release. 
-
-How do we know when it's `v1.0.0` ready? When we can show examples of how to build real applications:
-- [x] Publish website at [elm.land](https://elm.land)
-- [x] Add guide for "Hello world"
-- [x] Add guide for "Pages and layouts"
-- [x] Add guide for "User input"
-- [x] Add guide for "Working with REST APIs"
-- [ ] Add guide for "Working with GraphQL APIs"
-- [ ] Add guide for "Building a design system"
-- [ ] Add docs for "Upgrading from elm-spa"
-- [ ] Add docs for "Using Elm UI or Elm CSS"
-- [ ] Add docs for "Working with side-effects"
-- [ ] Add docs for "Accessing environment variables"
-- [ ] Add docs for "Interop with JS" (TS support is also being explored!)
-
 ## Contributing
 
 Elm Land is run a bit differently than some open-source projects. Rather than submitting issues and pull requests, everything with Elm Land  starts with a conversation!
 
-If you'd like to contribute to the codebase, fix issues with the guide, report weird bugs, or suggest cool features– join the [official Elm Land Discord here](https://discord.gg/vnmYFfySbH).
+If you'd like to contribute to the codebase, fix issues with the guide, report weird bugs, or suggest cool features– join the [official Elm Land Discord here](https://join.elm.land).
 
 Be sure to say hey, and tell us about yourself! We're excited to have you!
