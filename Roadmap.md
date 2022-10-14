@@ -58,7 +58,7 @@ The core Elm Land CLI is very minimal, and works with existing Elm community too
 Although these plugins are designed to work with Elm Land, they are __also__ being designed to be used in _any_ Elm project. That means if you have an Elm application today, and still want to use a plugin– you can!
 
 - [ ] Generate Elm code from GraphQL ([`elm-land graphql`](https://github.com/elm-land/elm-land/tree/main/projects/graphql))
-- [ ] Generate a custom Design System from colors, spacing, etc ([`elm-land ui`](https://github.com/elm-land/elm-land/tree/main/projects/graphql))
+- [ ] Generate a custom Design System from colors, spacing, etc ([`elm-land ui`](https://github.com/elm-land/elm-land/tree/main/projects/ui))
 
 ## Community-driven features 🌈 
 
