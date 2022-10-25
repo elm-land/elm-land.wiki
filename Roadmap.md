@@ -64,8 +64,8 @@ Although these plugins are designed to work with Elm Land, they are __also__ bei
 
 Members of the [Elm Land Discord](https://join.elm.land) have made some suggestions based on challenges they've encountered in practice. Not every problem should be solved at the framework-level, but here are some upcoming features driven by folks in the community:
 
+- [x] Allowing external redirects during user authentication
 - [ ] Supporting hash-based URL routing
-- [ ] Allowing external redirects during user authentication
 
 Come join the community and share your cool projects!
 
