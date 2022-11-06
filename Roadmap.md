@@ -67,6 +67,8 @@ Members of the [Elm Land Discord](https://join.elm.land) have made some suggesti
 - [x] Allowing external redirects during user authentication
 - [ ] Supporting hash-based URL routing
 
-Come join the community and share your cool projects!
+Come join the community and share suggestions, report bugs, and show off your latest Elm Land project!
+
+https://join.elm.land
 
 
