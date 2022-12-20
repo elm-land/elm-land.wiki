@@ -24,15 +24,15 @@ The core `elm-land` command-line tool (available on NPM) is designed to make cre
 
 - [x] Creating new projects (`elm-land init <project-name>`)
 - [x] Adding new pages and routes (`elm-land add page <url>`) 
-- [ ] Creating reusable layouts (`elm-land add layout <ModuleName>`)
+- [x] Creating reusable layouts (`elm-land add layout <ModuleName>`)
 - [x] Supporting Elm UI, Elm CSS, and custom view libraries (`elm-land customize view`)
 - [x] Sharing application state across pages (`elm-land customize shared`)
 - [x] Defining custom side-effects (`elm-land customize effect`)
 - [x] Providing built-in helpers for authentication (`elm-land customize auth`) 
-- [ ] Allow folks to see all routes in their app (`elm-land routes`)
-- [ ] Add support for catch-all routes (`/blog/*`)
+- [x] Allow folks to see all routes in their app (`elm-land routes`)
+- [x] Add support for catch-all routes (`/blog/*`)
 - [ ] Elm-quality error messages for Elm Land errors (User should _never_ see an Elm error in a generated file)
-- [ ] Explore TypeScript interop as the default
+- [x] Explore TypeScript interop as the default
 
 ### Sharing guides & resources
 
@@ -42,10 +42,10 @@ The official Elm Land website ([elm.land](https://elm.land)) is a resource to he
 - [x] Pages, layouts, and CSS
 - [x] User input
 - [x] JSON and REST APIs
-- [ ] User authentication
-- [ ] URLs and query parameters
-- [ ] Interop with JavaScript
-- [ ] Handling errors in production
+- [x] User authentication
+- [x] URLs and query parameters
+- [x] Interop with JavaScript
+- [x] Handling errors in production
 - [ ] Working with GraphQL APIs
 - [ ] Building a design system
 - [x] Deploying to production
@@ -65,7 +65,7 @@ Although these plugins are designed to work with Elm Land, they are __also__ bei
 Members of the [Elm Land Discord](https://join.elm.land) have made some suggestions based on challenges they've encountered in practice. Not every problem should be solved at the framework-level, but here are some upcoming features driven by folks in the community:
 
 - [x] Allowing external redirects during user authentication
-- [ ] Supporting hash-based URL routing
+- [x] Supporting hash-based URL routing
 
 Come join the community and share suggestions, report bugs, and show off your latest Elm Land project!
 
