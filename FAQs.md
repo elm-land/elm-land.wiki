@@ -1,4 +1,4 @@
-# Frequently asked questions
+# 🙋‍♂️ Frequently asked questions
 
 ## Does Elm Land support SSR?
 
