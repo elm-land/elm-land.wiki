@@ -31,7 +31,7 @@ The core `elm-land` command-line tool (available on NPM) is designed to make cre
 - [x] Providing built-in helpers for authentication (`elm-land customize auth`) 
 - [x] Allow folks to see all routes in their app (`elm-land routes`)
 - [x] Add support for catch-all routes (`/blog/*`)
-- [ ] Elm-quality error messages for Elm Land errors (User should _never_ see an Elm error in a generated file)
+- [x] Elm-quality error messages for Elm Land errors (User should _never_ see an Elm error in a generated file)
 - [x] Explore TypeScript interop as the default
 
 ### Sharing guides & resources
